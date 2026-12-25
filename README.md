@@ -4,6 +4,8 @@ A small Streamlit app that writes Power BI DAX from a plain-English request. It 
 
 **Tools:** Python, Streamlit, Google Gemini API, Power BI (DAX)
 
+**Live app:** [dax-generator.streamlit.app](https://dax-generator.streamlit.app) (bring your own Gemini API key)
+
 ![The app after generating a Return Rate % measure](images/app_screenshot.png)
 
 ## Why I built it
